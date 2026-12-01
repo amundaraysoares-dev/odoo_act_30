@@ -109,9 +109,9 @@ Yo elegí **Project** ya que es una aplicación muy útil, la cual permite lleva
 
 Desde **Aplicaciones** activaremos el módulo de **Proyectos** y tendremos que entrar dentro de **Ajustes** y activar la opción de **Etapas del proyecto**; esto nos permitirá ir marcando en qué estado está (pendiente, hecho, cancelado, etc.).
 
-![Captura desde 2026-11-30 13-24-35.png](../../Im%C3%A1genes/Capturas%20de%20pantalla/odoo%20malvado/Captura%20desde%202026-11-30%2013-24-35.png)
 
 
+![Captura desde 2026-11-30 13-24-35.png](fotos/Captura%20desde%202026-11-30%2013-24-35.png)
 
 
 
