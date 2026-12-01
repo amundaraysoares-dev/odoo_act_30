@@ -29,7 +29,6 @@
 
 ![img.png](fotos/img.png)
 
-![img_2.png](fotos/img_2.png)
 
 2. **Empresas y autónomos.**
 
@@ -38,11 +37,16 @@
 
 3. **Personas de contacto.**
 
-![Captura desde 2026-11-24 11-29-24.png](../../Im%C3%A1genes/Capturas%20de%20pantalla/odoo%20malvado/Captura%20desde%202026-11-24%2011-29-24.png)
+![Captura desde 2026-11-24 11-29-24.png](fotos/Captura%20desde%202026-11-24%2011-29-24.png)
+
+![img_10.png](fotos/img_10.png)
+
 
 4. **Categorías de producto, con sus cuentas contables.**
 
-![Captura desde 2026-11-24 12-39-19.png](../../Im%C3%A1genes/Capturas%20de%20pantalla/odoo%20malvado/Captura%20desde%202026-11-24%2012-39-19.png)
+![img_8.png](fotos/img_8.png)
+
+![img_9.png](fotos/img_9.png)
 
 5. **Productos, con sus impuestos y proveedores.**
 
