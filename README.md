@@ -70,7 +70,9 @@
 
 # 🧾 EJERCICIO 5. FACTURAS
 
-![Captura desde 2026-12-01 12-41-35.png](fotos/Captura%20desde%202026-12-01%2012-41-35.png)
+lista de facturas emitidas
+
+![img_11.png](fotos/img_11.png)
 
 ### Factura en PDF
 
