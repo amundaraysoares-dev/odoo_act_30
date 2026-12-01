@@ -35,6 +35,7 @@
 
 ![Captura desde 2026-11-24 09-43-53.png](fotos/Captura%20desde%202026-11-24%2009-43-53.png)
 
+
 3. **Personas de contacto.**
 
 ![Captura desde 2026-11-24 11-29-24.png](../../Im%C3%A1genes/Capturas%20de%20pantalla/odoo%20malvado/Captura%20desde%202026-11-24%2011-29-24.png)
