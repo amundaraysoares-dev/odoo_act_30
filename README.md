@@ -70,7 +70,7 @@
 
 # 🧾 EJERCICIO 5. FACTURAS
 
-![Captura desde 2026-11-30 10-15-28.png](../../Im%C3%A1genes/Capturas%20de%20pantalla/odoo%20malvado/Captura%20desde%202026-11-30%2010-15-28.png)
+![Captura desde 2026-12-01 12-41-35.png](fotos/Captura%20desde%202026-12-01%2012-41-35.png)
 
 ### Factura en PDF
 
